@@ -1,0 +1,12 @@
+# الخطوة 0 — المكتبات المطلوبة لتشغيل خادم الشات بوت وموصل Ollama
+# FastAPI لبناء واجهات برمجة التطبيقات (REST API)
+fastapi>=0.115.0
+
+# Uvicorn لتشغيل خادم ASGI
+uvicorn[standard]>=0.32.0
+
+# Requests للتواصل مع خادم Ollama المحلي عبر HTTP
+requests>=2.32.0
+
+# Pydantic للتحقق من صحة البيانات والنماذج (Schemas)
+pydantic>=2.9.0
